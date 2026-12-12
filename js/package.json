@@ -10,7 +10,7 @@
   },
   "files": ["index.js", "index.d.ts", "README.md", "LICENSE"],
   "engines": { "node": ">=20" },
-  "scripts": { "test": "node --test test/" },
+  "scripts": { "test": "node --test" },
   "keywords": ["ai-agents", "refunds", "guardrails", "mcp", "payments", "ecommerce", "llm-security", "vercel-ai", "openai"],
   "homepage": "https://vetoloom.com",
   "license": "MIT"
