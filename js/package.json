@@ -1,6 +1,6 @@
 {
   "name": "vetoloom",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A refund tool your AI agent can't abuse: every refund checked against the order, your limits and your refund policy before money moves.",
   "type": "module",
   "main": "./index.js",
@@ -12,6 +12,8 @@
   "engines": { "node": ">=20" },
   "scripts": { "test": "node --test" },
   "keywords": ["ai-agents", "refunds", "guardrails", "mcp", "payments", "ecommerce", "llm-security", "vercel-ai", "openai"],
-  "homepage": "https://vetoloom.com",
+  "homepage": "https://vetoloom.com/developers/",
+  "repository": { "type": "git", "url": "git+https://github.com/Vetoloom/vetoloom-agent.git", "directory": "js" },
+  "bugs": { "url": "https://github.com/Vetoloom/vetoloom-agent/issues" },
   "license": "MIT"
 }

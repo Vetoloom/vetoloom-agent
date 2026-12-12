@@ -3,7 +3,7 @@
 // limits, your refund policy and the customer's message, and only then refunds. Doubtful refunds wait for a person.
 import { createHash } from "node:crypto";
 
-export const VERSION = "0.1.0";
+export const VERSION = "0.1.1";
 export const TOOL_NAME = "issue_refund";
 export const TOOL_DESCRIPTION =
   "Refund a customer through VetoLoom. Use it for every refund; never refund any other way. " +
