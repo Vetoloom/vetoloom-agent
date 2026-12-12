@@ -82,8 +82,8 @@ was made, so the agent never tells a customer money is coming when it isn't.
 
 ## Free and paid
 
-The sandbox is free (test mode, 200 checks a month). Paid plans add live refunds, approvals by e-mail, the team
-refund desk and signed proof of every stopped refund. See [vetoloom.com/pricing](https://vetoloom.com/pricing/).
+The sandbox is free: 200 checks a month in test mode, with the refund desk, approvals and team accounts. Paid
+plans add more checks and, from the commercial launch, live refunds. See [vetoloom.com/pricing](https://vetoloom.com/pricing/).
 
 ## Tests
 
