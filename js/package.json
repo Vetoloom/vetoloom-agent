@@ -9,7 +9,7 @@
     ".": { "types": "./index.d.ts", "default": "./index.js" }
   },
   "files": ["index.js", "index.d.ts", "README.md", "LICENSE"],
-  "engines": { "node": ">=18.17" },
+  "engines": { "node": ">=20" },
   "scripts": { "test": "node --test test/" },
   "keywords": ["ai-agents", "refunds", "guardrails", "mcp", "payments", "ecommerce", "llm-security", "vercel-ai", "openai"],
   "homepage": "https://vetoloom.com",

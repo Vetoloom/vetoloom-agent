@@ -1,4 +1,4 @@
-// VetoLoom for AI agents: a refund tool your agent can't abuse. No dependencies, Node 18+ (global fetch).
+// VetoLoom for AI agents: a refund tool your agent can't abuse. No dependencies, Node 20+ (global fetch).
 // Your agent never holds Stripe, Shopify or PayPal keys. It asks VetoLoom; VetoLoom checks the real order, your
 // limits, your refund policy and the customer's message, and only then refunds. Doubtful refunds wait for a person.
 import { createHash } from "node:crypto";

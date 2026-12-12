@@ -7,7 +7,7 @@ name = "vetoloom"
 version = "0.1.0"
 description = "A refund tool your AI agent can't abuse: every refund checked against the order, your limits and your refund policy before money moves."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = []
 keywords = ["ai-agents", "refunds", "guardrails", "mcp", "payments", "ecommerce", "llm-security", "openai-agents", "langchain"]
 classifiers = [

@@ -7,7 +7,7 @@ VetoLoom checks the refund against the real order (what was paid, what was alrea
 own refund policy and the customer's message. Fair refunds go through. Too much, twice, or talked-into refunds are
 stopped. Large or doubtful ones wait for a person. Your agent gets a plain answer it can pass on to the customer.
 
-- No dependencies. Python 3.9+.
+- No dependencies. Python 3.10+.
 - Works with OpenAI Agents SDK, LangChain / LangGraph, the OpenAI and Anthropic APIs, and any MCP client.
 - Your agent never holds payment keys. VetoLoom makes the refund in Shopify, WooCommerce, Stripe, Mollie, PayPal or
   Adyen once it passes.

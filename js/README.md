@@ -7,7 +7,7 @@ VetoLoom checks the refund against the real order (what was paid, what was alrea
 own refund policy and the customer's message. Fair refunds go through. Too much, twice, or talked-into refunds are
 stopped. Large or doubtful ones wait for a person.
 
-- No dependencies. Node 18+.
+- No dependencies. Node 20+.
 - Works with the Vercel AI SDK, the OpenAI and Anthropic APIs, and any framework that takes a JSON-schema tool.
 - Your agent never holds payment keys. VetoLoom makes the refund in Shopify, WooCommerce, Stripe, Mollie, PayPal or
   Adyen once it passes.
