@@ -1,5 +1,7 @@
 # vetoloom
 
+<!-- mcp-name: io.github.Vetoloom/vetoloom -->
+
 **A refund tool your AI agent can't abuse.**
 
 Give your support agent one tool, `issue_refund`, instead of your Stripe or Shopify key. Before any money moves,
@@ -65,9 +67,11 @@ result = call_tool(vl, tool_call.function.arguments)   # Anthropic: call_tool(vl
 **MCP (Claude Desktop, Cursor and others)**
 
 ```json
-{"mcpServers": {"vetoloom": {"command": "python", "args": ["-m", "vetoloom.mcp"],
+{"mcpServers": {"vetoloom": {"command": "uvx", "args": ["vetoloom"],
                              "env": {"VETOLOOM_AGENT_KEY": "your agent key"}}}}
 ```
+
+No uv? After `pip install vetoloom` use `"command": "vetoloom-mcp"` (or `python -m vetoloom.mcp`).
 
 ## What the agent gets back
 

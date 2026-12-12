@@ -20,7 +20,7 @@ pass on to the customer, and never holds a payment key.
 |---|---|
 | Python | [`python/`](python/) · `pip install vetoloom` · OpenAI Agents SDK, LangChain, OpenAI and Anthropic APIs, MCP |
 | JavaScript / TypeScript | [`js/`](js/) · `npm install vetoloom` · Vercel AI SDK, OpenAI and Anthropic APIs |
-| MCP (Claude Desktop, Cursor, …) | `python -m vetoloom.mcp` |
+| MCP (Claude Desktop, Cursor, …) | `uvx vetoloom`, or `vetoloom-mcp` after `pip install vetoloom` |
 
 ```python
 from agents import Agent

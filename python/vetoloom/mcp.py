@@ -1,6 +1,7 @@
 """VetoLoom MCP server with one tool, issue_refund. No dependencies.
 
-    python -m vetoloom.mcp        (env: VETOLOOM_AGENT_KEY, optional VETOLOOM_URL)
+    uvx vetoloom                  (or: vetoloom-mcp, python -m vetoloom.mcp)
+    env: VETOLOOM_AGENT_KEY, optional VETOLOOM_URL
 
 Claude Desktop / any MCP client:
     {"mcpServers": {"vetoloom": {"command": "python", "args": ["-m", "vetoloom.mcp"],
@@ -64,5 +65,10 @@ def serve(stdin=None, stdout=None, vl=None):
             _reply(stdout, message_id, error={"code": -32601, "message": "Method not found"})
 
 
-if __name__ == "__main__":
+def main():
+    """Console entry point: `vetoloom` / `vetoloom-mcp`."""
     serve()
+
+
+if __name__ == "__main__":
+    main()

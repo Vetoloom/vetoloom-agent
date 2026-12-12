@@ -4,3 +4,6 @@ build/
 dist/
 node_modules/
 *.tgz
+mcp-publisher.exe
+mcp-publisher.tar.gz
+.mcpregistry_*

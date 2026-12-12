@@ -23,7 +23,7 @@ from decimal import Decimal, InvalidOperation, ROUND_HALF_UP
 from typing import Any, Callable, Optional
 
 __all__ = ["VetoLoom", "Decision", "VetoLoomError", "TOOL_NAME", "TOOL_DESCRIPTION", "TOOL_PARAMETERS"]
-__version__ = "0.1.1"
+__version__ = "0.1.2"
 
 DEFAULT_URL = "https://app.vetoloom.com"
 _SETTLED = {"completed", "blocked", "failed", "waiting_for_approval", "resolved_with_store_credit"}

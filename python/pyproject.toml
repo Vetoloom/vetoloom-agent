@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "vetoloom"
-version = "0.1.1"
+version = "0.1.2"
 description = "A refund tool your AI agent can't abuse: every refund checked against the order, your limits and your refund policy before money moves."
 readme = "README.md"
 requires-python = ">=3.10"
@@ -17,6 +17,10 @@ classifiers = [
 ]
 license = "MIT"
 license-files = ["LICENSE"]
+
+[project.scripts]
+vetoloom = "vetoloom.mcp:main"
+vetoloom-mcp = "vetoloom.mcp:main"
 
 [project.optional-dependencies]
 openai-agents = ["openai-agents"]

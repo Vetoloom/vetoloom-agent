@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Vetoloom/vetoloom",
+  "title": "VetoLoom refund guard",
+  "description": "A refund tool your AI agent can't abuse: every refund checked before money moves.",
+  "version": "0.1.2",
+  "websiteUrl": "https://vetoloom.com/developers/",
+  "repository": {
+    "url": "https://github.com/Vetoloom/vetoloom-agent",
+    "source": "github",
+    "subfolder": "python"
+  },
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "vetoloom",
+      "version": "0.1.2",
+      "runtimeHint": "uvx",
+      "transport": { "type": "stdio" },
+      "environmentVariables": [
+        {
+          "name": "VETOLOOM_AGENT_KEY",
+          "description": "Agent key from app.vetoloom.com (free sandbox, test mode)",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}
