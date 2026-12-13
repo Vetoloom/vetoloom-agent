@@ -33,6 +33,9 @@ agent = Agent(name="Support", instructions="Help customers of our shop.", tools=
 Works with shops on Shopify, WooCommerce, Stripe, Mollie, PayPal and Adyen. Start free at
 [app.vetoloom.com](https://app.vetoloom.com) (test mode, no card), connect your shop and copy the agent key.
 
+The MCP server is also listed on [Glama](https://glama.ai/mcp/servers/Vetoloom/vetoloom-agent), where you can
+browse its tool and check its quality score.
+
 Both packages have no dependencies. Tests run on every push (`.github/workflows/test.yml`).
 
 MIT licensed. Made by [VetoLoom](https://vetoloom.com).
